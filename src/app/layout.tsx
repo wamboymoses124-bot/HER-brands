@@ -1,13 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Great_Vibes, Outfit } from "next/font/google";
 import { CookieBanner } from "@/components/cookie-banner";
 import { InstallAppBanner } from "@/components/install-app";
 import { allowIndex } from "@/lib/utils";
 import "./globals.css";
 
-const sans = Outfit({ subsets: ["latin"], variable: "--font-outfit", weight: ["300", "400", "500", "600"] });
-const serif = Cormorant_Garamond({ subsets: ["latin"], variable: "--font-cormorant", weight: ["500", "600", "700"] });
-const script = Great_Vibes({ subsets: ["latin"], variable: "--font-script", weight: "400" });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://127.0.0.1:43123";
 
@@ -49,7 +45,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-ZA" className={`${sans.variable} ${serif.variable} ${script.variable}`}>
+    <html lang="en-ZA">
       <body>
         <a className="skip" href="#content">Skip to content</a>
         <InstallAppBanner />

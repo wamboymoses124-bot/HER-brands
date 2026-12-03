@@ -1,6 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap");
 @import "tailwindcss";
 
 :root {
+  --font-outfit: "Outfit";
+  --font-cormorant: "Cormorant Garamond";
+  --font-script: "Great Vibes";
   --cream: #fff8f6;
   --paper: #fffdfb;
   --satin: #f7d5dc;
